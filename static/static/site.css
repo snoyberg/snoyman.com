@@ -71,7 +71,19 @@ h3 { margin-top: 1.8rem; }
   min-height: 76px;
   padding: .55rem 1rem;
 }
-.navbar-brand img { height: 44px; object-fit: contain; width: auto; }
+/* Keep the light masthead readable over the legacy inner-page theme. */
+.navbar .navbar-brand, .inner-page .navbar .navbar-brand {
+  align-items: center;
+  color: var(--navy) !important;
+  display: inline-flex;
+  font-size: 1.05rem;
+  font-weight: 700;
+  gap: .55rem;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+}
+.navbar .navbar-brand:hover, .inner-page .navbar .navbar-brand:hover { color: var(--brand) !important; }
+.navbar-brand img { flex: 0 0 44px; height: 44px; width: 44px; }
 .navbar .nav-link, .inner-page .navbar .nav-link {
   color: #344451 !important;
   font-size: .91rem;

@@ -16,6 +16,30 @@ A visitor moving between these sites should feel that they came from the same wo
 
 Family resemblance should come from repeated design decisions, not from putting the same logo on every product.
 
+## Identity and legal hierarchy
+
+Lead with the person. Michael's professional identity is **Michael Snoyman**, with `snoyman.com` as the personal and professional home. His independent practice covers technical leadership, scoped product builds, architecture, and advisory, alongside his own products and open source work. Keep the homepage broad enough for his writing, interests, and family life; use `/work/` for professional detail.
+
+**Velox Warp Ltd.** is the company used for contracting and invoicing. State the full legal party where a contract, invoice, or other business document needs it, separately from the personal masthead. The personal mark does not establish who is entering an agreement, and the company name need not lead ordinary correspondence.
+
+**Miriam Snoyman** can use the same family mark, typography, and colors with her own name and contact details. Do not infer a job title, profession, or signing authority from the shared identity. Use a company affiliation only when it is relevant to the correspondence.
+
+Products may retain their own names and marks. A common palette and typographic discipline establish the relationship without replacing a product's identity with either personal or company branding.
+
+### Snoyman production mark
+
+The approved mark keeps the current teal arcs, small coral ticks, and dark sans-serif S. Its S is outlined so it renders without depending on a recipient's fonts. It is a refinement of the current identity, not a return to the earlier blue mark.
+
+| Master | Use |
+| --- | --- |
+| [`snoyman-mark-color.svg`](../static/brand/snoyman-mark-color.svg) | Website, ordinary correspondence, and color documents |
+| [`snoyman-mark-navy.svg`](../static/brand/snoyman-mark-navy.svg) | Restrained formal documents and single-color applications; `#102A43` |
+| [`snoyman-mark-black.svg`](../static/brand/snoyman-mark-black.svg) | Monochrome printing and other black-only applications |
+
+The color master uses teal `#087F8C`, coral `#D96C2F`, dark S `#17212B`, and pale circle `#F4F7F8`. Navy and black variants have transparent backgrounds. Preserve their geometry, aspect ratio, and internal spacing. Allow at least one tick-width of clear space around the visible mark; do not crowd it against a name or rule. Use a light background and keep the mark secondary to the person's name.
+
+These SVGs are the production sources. The outlined S was prepared from Liberation Sans Regular, an Arial-compatible face; it should not be described as an exact outline of the previous live Arial glyph. Do not replace the paths with live text or introduce a font dependency. Existing raster fallbacks and email-specific assets retain the same teal/coral direction; updating a site's mark does not by itself change email branding or account configuration.
+
 ## Principles
 
 ### 1. Technical, not "techy"
@@ -192,7 +216,7 @@ Avoid turning it into a corporate product page. It should feel like the human ce
 
 ### Velox Warp
 
-Role: company / consulting identity.
+Role: legal company and contracting identity supporting Michael's independent practice.
 
 This is the cleanest expression of the base family system:
 
@@ -202,7 +226,7 @@ This is the cleanest expression of the base family system:
 - sparse, professional composition;
 - existing line-based Velox Warp mark.
 
-Use this site as the baseline when a new project has no stronger product-specific direction.
+Use this visual treatment as the baseline when a new project has no stronger product-specific direction. Lead Michael's professional introductions with his name and `snoyman.com`; use the Velox Warp name where the company itself is the subject or legal party.
 
 ### TryCrypto
 
