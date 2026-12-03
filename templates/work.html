@@ -5,7 +5,7 @@
 {% endblock pagehead %}
 
 {% block subtitle %}
-<p class="h6 text-uppercase wt-letter-spacing-sm mb-0">Professional background and availability</p>
+<p class="h6 text-uppercase wt-letter-spacing-sm mb-0">Independent technical practice</p>
 {% endblock subtitle %}
 
 {% block content %}
@@ -14,21 +14,25 @@
 <div class="work-intro">
   {{ page.content | safe }}
   <div class="hero-actions">
-    <a class="btn btn-primary" href="{{ get_url(path="resume.pdf") }}">Download résumé</a>
-    <a class="btn btn-outline-primary" href="mailto:michael@snoyman.com">Contact me</a>
+    <a class="btn btn-primary" href="mailto:michael@snoyman.com">Discuss a project</a>
+    <a class="btn btn-outline-primary" href="{{ get_url(path="resume.pdf") }}">Download résumé</a>
   </div>
 </div>
 
-<h2>Current availability</h2>
-<p>I am looking for executive or senior technical leadership roles where deep engineering judgment matters: CTO, VP Engineering, Head of Engineering, principal architect, or senior consulting leadership.</p>
-
-<h2>Leadership focus</h2>
+<h2>My independent practice</h2>
 <div class="focus-grid">
-  <div><h3>Engineering leadership</h3><p>Hiring, mentoring, training, and leading 100+ engineers and technical contributors through real delivery pressure.</p></div>
-  <div><h3>Architecture and risk</h3><p>Owning systems that need to remain reliable, secure, maintainable, and able to evolve after launch.</p></div>
-  <div><h3>Business translation</h3><p>Aligning engineering, product, executives, investors, customers, and incumbent teams through ambiguity.</p></div>
-  <div><h3>Financial systems</h3><p>Applying actuarial training to fintech, trading, tokenization, DeFi, prediction markets, insurance, and other risk-sensitive domains.</p></div>
+  <div><h3>Technical leadership</h3><p>Set technical direction, make architecture and delivery decisions, and help engineering teams work through difficult transitions. I stay close to both the code and the people doing the work.</p></div>
+  <div><h3>Scoped product builds</h3><p>Turn a defined product problem into working software, with a clear scope, practical milestones, and a plan for operating and maintaining it.</p></div>
+  <div><h3>Architecture and advisory</h3><p>Review a system or a proposed approach, identify the important risks, and help founders and technical teams choose a workable next step.</p></div>
+  <div><h3>Own products and open source</h3><p>I also develop my own products and reusable technical assets, alongside my open source work. Explore my <a href="{{ get_url(path="@/projects.md") }}">current projects</a>.</p></div>
 </div>
+
+<h2>Starting a conversation</h2>
+<p>Tell me what you're building, where you're stuck, and the outcome you need. We can discuss whether a focused review, a build, or ongoing technical leadership would be useful. <a href="mailto:michael@snoyman.com">Email michael@snoyman.com</a>.</p>
+
+<h2>Background</h2>
+<p>Previously, I led architecture, delivery, client strategy, and engineering teams at FP Complete / FP Block, where I served as CTO / VP of Advanced Software until June 2026. My experience includes hiring, mentoring, training, and leading more than 100 engineers and technical contributors, as well as applying actuarial training to financial systems.</p>
+<p>I'm the founding author or original architect of Haskell ecosystem projects including Stack, Stackage, Yesod, Warp, and WAI, and have authored books and training programs on practical typed functional programming and Rust.</p>
 
 <h2>Relevant domains</h2>
 <ul class="domain-list">
@@ -39,6 +43,9 @@
   <li>Enterprise software</li>
   <li>Rust, Haskell, TypeScript, and SQL</li>
 </ul>
+
+<h2>Contracting</h2>
+<p>I work under my own name. <a href="https://veloxwarp.com">Velox Warp Ltd.</a> is my company for contracting and invoicing; the agreement identifies the legal parties and the scope of each engagement.</p>
 
 <h2 id="publications">Publications</h2>
 <ul>

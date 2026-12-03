@@ -2,8 +2,9 @@
 
 <nav class="js-navbar-scroll navbar fixed-top navbar-expand-lg" aria-label="Primary navigation">
   <div class="container">
-    <a class="navbar-brand" href="{{ get_url(path="@/_index.md") }}">
-      <img src="{{ get_url(path="img/snoylogo-v2.png") }}" width="213" height="44" alt="Michael Snoyman home">
+    <a class="navbar-brand" href="{{ get_url(path="@/_index.md") }}" aria-label="Michael Snoyman home">
+      <img src="{{ get_url(path="brand/snoyman-mark-color.svg") }}" width="44" height="44" alt="">
+      <span>Michael Snoyman</span>
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo" aria-controls="navbarTogglerDemo" aria-expanded="false" aria-label="Toggle navigation">
       <i class="fas fa-bars"></i>
@@ -139,7 +140,7 @@
 {% endmacro share %}
 
 {% macro favicons() %}
-<link rel="icon" href="{{ get_url(path=".well-known/bimi/snoyman-bimi.svg") }}" type="image/svg+xml">
+<link rel="icon" href="{{ get_url(path="brand/snoyman-mark-color.svg") }}" type="image/svg+xml">
 <link rel="apple-touch-icon" sizes="57x57" href="{{ get_url(path="apple-icon-57x57.png") }}">
 <link rel="apple-touch-icon" sizes="60x60" href="{{ get_url(path="apple-icon-60x60.png") }}">
 <link rel="apple-touch-icon" sizes="72x72" href="{{ get_url(path="apple-icon-72x72.png") }}">
