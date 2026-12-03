@@ -1,7 +1,7 @@
 {% extends "index.html" %}
 
 {% block pagehead %}
-<link rel="stylesheet" href="{{ get_url(path="static/home.css") }}">
+<link rel="stylesheet" href="{{ get_url(path="static/home.css", cachebust=true) }}">
 {% endblock pagehead %}
 
 {% block subtitle %}
