@@ -45,7 +45,7 @@
 .focus-grid p,
 .profile-card p,
 .profile-card li {
-    color: var(--muted);
+    color: var(--ink);
     line-height: 1.55;
 }
 
